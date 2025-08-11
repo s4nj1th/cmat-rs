@@ -1,0 +1,16 @@
+target/
+**/*.rs.bk
+Cargo.lock
+
+*.exe
+*.dll
+*.so
+*.dylib
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+*.code-workspace
+
+*.log
